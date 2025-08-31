@@ -6,3 +6,4 @@
 
 # Weaknesses:
 1. not ideal for storing large files 
+2. struggles with binary files 
