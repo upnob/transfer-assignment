@@ -1,0 +1,7 @@
+Strenghts:
+
+
+
+
+
+Weaknesses:
