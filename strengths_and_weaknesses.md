@@ -5,3 +5,4 @@
 
 
 # Weaknesses:
+1. not ideal for storing large files 
